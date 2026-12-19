@@ -1,24 +1,24 @@
 class S2 < Formula
   desc "CLI for S2"
   homepage "https://s2.dev"
-  version "0.58.0"
+  version "0.58.1"
   license "Apache-2.0"
 
   if OS.mac?
     if Hardware::CPU.intel?
       url "https://github.com/s2-streamstore/s2/releases/download/s2-cli-v#{version}/s2-x86_64-apple-darwin.zip"
-      sha256 "41853bcf0c5801cd41e8d3b7a2adda6682fd63797c103a544e98fefb737d0780"
+      sha256 "a09418e5bf03dfb3229498995f5080e3e78919be3c9c89829f71b36b52e0748e"
     else
       url "https://github.com/s2-streamstore/s2/releases/download/s2-cli-v#{version}/s2-aarch64-apple-darwin.zip"
-      sha256 "f94b45fa362ced08715ccfef176e91b0ad1007876c287ed8501541a603b2bd5e"
+      sha256 "9c03501c68693013069013563d1f92732d717e290edc8c47aeb91e1fc0018b04"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
       url "https://github.com/s2-streamstore/s2/releases/download/s2-cli-v#{version}/s2-x86_64-unknown-linux-gnu.zip"
-      sha256 "7837fd36dfa8a0ca25b2e1a704810192793144c6d6e2f4a0674fe9539d7cf84d"
+      sha256 "35852fb0da3a978dac267ae4e9e17c428d3b315826b9cee31ddc562ea7c21dca"
     else
       url "https://github.com/s2-streamstore/s2/releases/download/s2-cli-v#{version}/s2-aarch64-unknown-linux-gnu.zip"
-      sha256 "6dfaad9ff1549f3c91ec00873458339386ce24943f8cd2956fd470bde5d86e4a"
+      sha256 "92b14f872d4167e835d51537ae315975d5da92e124296e1318f4dac6eb7285dd"
     end
   end
 
